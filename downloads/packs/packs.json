@@ -1,0 +1,16 @@
+{
+  "about": "Song packs shown in the After Hours app (Import tab > Song packs). Only list songs you have the rights to give away. See README.md.",
+  "packs": [
+    {
+      "name": "Starter songs",
+      "songs": [
+        {"file": "../starter/brask-faultline.mp3", "name": "Brask - Faultline.mp3"},
+        {"file": "../starter/delta-park-echo-chamber.mp3", "name": "Delta Park - Echo Chamber.mp3"},
+        {"file": "../starter/ember-lane-let-it-go-now.mp3", "name": "Ember Lane - Let It Go Now.mp3"},
+        {"file": "../starter/halden-rue-midnight-arcade.mp3", "name": "Halden Rue - Midnight Arcade.mp3"},
+        {"file": "../starter/hollow-kites-overpass.mp3", "name": "Hollow Kites - Overpass.mp3"},
+        {"file": "../starter/ivo-crane-bluebird-static.mp3", "name": "Ivo Crane - Bluebird Static.mp3"}
+      ]
+    }
+  ]
+}

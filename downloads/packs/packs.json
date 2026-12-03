@@ -3,34 +3,15 @@
   "packs": [
     {
       "name": "Starter songs",
-      "songs": [
-        {
-          "file": "../starter/low-tide.mp3",
-          "name": "After Hours Originals - Low Tide.mp3"
-        }
-      ]
+      "songs": []
     },
     {
       "name": "2010's",
-      "songs": [
-        {
-          "file": "2010s/skyline-rush.mp3",
-          "name": "After Hours Originals - Skyline Rush.mp3"
-        },
-        {
-          "file": "2010s/neon-summer.mp3",
-          "name": "After Hours Originals - Neon Summer.mp3"
-        }
-      ]
+      "songs": []
     },
     {
       "name": "EDM",
-      "songs": [
-        {
-          "file": "edm/night-pulse.mp3",
-          "name": "After Hours Originals - Night Pulse.mp3"
-        }
-      ]
+      "songs": []
     }
   ]
 }

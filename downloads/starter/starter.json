@@ -2,30 +2,6 @@
   "about": "Starter songs offered by the After Hours app (Try it with starter songs). Only list songs you have the rights to share. See README.md.",
   "songs": [
     {
-      "file": "brask-faultline.mp3",
-      "name": "Brask - Faultline.mp3"
-    },
-    {
-      "file": "delta-park-echo-chamber.mp3",
-      "name": "Delta Park - Echo Chamber.mp3"
-    },
-    {
-      "file": "ember-lane-let-it-go-now.mp3",
-      "name": "Ember Lane - Let It Go Now.mp3"
-    },
-    {
-      "file": "halden-rue-midnight-arcade.mp3",
-      "name": "Halden Rue - Midnight Arcade.mp3"
-    },
-    {
-      "file": "hollow-kites-overpass.mp3",
-      "name": "Hollow Kites - Overpass.mp3"
-    },
-    {
-      "file": "ivo-crane-bluebird-static.mp3",
-      "name": "Ivo Crane - Bluebird Static.mp3"
-    },
-    {
       "file": "low-tide.mp3",
       "name": "After Hours Originals - Low Tide.mp3"
     }

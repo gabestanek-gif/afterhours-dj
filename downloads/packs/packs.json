@@ -4,12 +4,43 @@
     {
       "name": "Starter songs",
       "songs": [
-        {"file": "../starter/brask-faultline.mp3", "name": "Brask - Faultline.mp3"},
-        {"file": "../starter/delta-park-echo-chamber.mp3", "name": "Delta Park - Echo Chamber.mp3"},
-        {"file": "../starter/ember-lane-let-it-go-now.mp3", "name": "Ember Lane - Let It Go Now.mp3"},
-        {"file": "../starter/halden-rue-midnight-arcade.mp3", "name": "Halden Rue - Midnight Arcade.mp3"},
-        {"file": "../starter/hollow-kites-overpass.mp3", "name": "Hollow Kites - Overpass.mp3"},
-        {"file": "../starter/ivo-crane-bluebird-static.mp3", "name": "Ivo Crane - Bluebird Static.mp3"}
+        {
+          "file": "../starter/brask-faultline.mp3",
+          "name": "Brask - Faultline.mp3"
+        },
+        {
+          "file": "../starter/delta-park-echo-chamber.mp3",
+          "name": "Delta Park - Echo Chamber.mp3"
+        },
+        {
+          "file": "../starter/ember-lane-let-it-go-now.mp3",
+          "name": "Ember Lane - Let It Go Now.mp3"
+        },
+        {
+          "file": "../starter/halden-rue-midnight-arcade.mp3",
+          "name": "Halden Rue - Midnight Arcade.mp3"
+        },
+        {
+          "file": "../starter/hollow-kites-overpass.mp3",
+          "name": "Hollow Kites - Overpass.mp3"
+        },
+        {
+          "file": "../starter/ivo-crane-bluebird-static.mp3",
+          "name": "Ivo Crane - Bluebird Static.mp3"
+        }
+      ]
+    },
+    {
+      "name": "2010's",
+      "songs": [
+        {
+          "file": "2010s/skyline-rush.mp3",
+          "name": "After Hours Originals - Skyline Rush.mp3"
+        },
+        {
+          "file": "2010s/neon-summer.mp3",
+          "name": "After Hours Originals - Neon Summer.mp3"
+        }
       ]
     }
   ]

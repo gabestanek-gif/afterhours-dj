@@ -6,9 +6,36 @@
       "songs": []
     },
     {
-      "name": "EDM",
-      "songs": []
-    },
+  "name": "EDM",
+  "songs": [
+    {"file": "edm/Avicii - Levels.mp3", "name": "Avicii - Levels.mp3"},
+    {"file": "edm/Calvin Harris (ft. Ayah Marar) - Thinking About You.mp3", "name": "Calvin Harris - Thinking About You ft. Ayah Marar.mp3"},
+    {"file": "edm/Calvin Harris - Blame (Audio) ft. John Newman.mp3", "name": "Calvin Harris - Blame ft. John Newman.mp3"},
+    {"file": "edm/Calvin Harris - I'm Not Alone (2019 Edit) [Official Audio].mp3", "name": "Calvin Harris - I'm Not Alone (2019 Edit).mp3"},
+    {"file": "edm/Calvin Harris - Summer (Audio).mp3", "name": "Calvin Harris - Summer.mp3"},
+    {"file": "edm/Calvin Harris - Sweet Nothing ft. Florence Welch.mp3", "name": "Calvin Harris - Sweet Nothing ft. Florence Welch.mp3"},
+    {"file": "edm/Calvin Harris, Ellie Goulding - I Need Your Love (Lyrics).mp3", "name": "Calvin Harris, Ellie Goulding - I Need Your Love.mp3"},
+    {"file": "edm/Calvin Harris, Rihanna - This Is What You Came For (Lyrics).mp3", "name": "Calvin Harris, Rihanna - This Is What You Came For.mp3"},
+    {"file": "edm/Clarity.mp3", "name": "Zedd - Clarity ft. Foxes.mp3"},
+    {"file": "edm/DJ Snake, Lil Jon - Turn Down for What (Audio).mp3", "name": "DJ Snake, Lil Jon - Turn Down for What.mp3"},
+    {"file": "edm/David Guetta & Bebe Rexha - I'm Good (Blue) [Official Lyric Video].mp3", "name": "David Guetta & Bebe Rexha - I'm Good (Blue).mp3"},
+    {"file": "edm/Disco Lines & Tinashe - No Broke Boys (Lyrics).mp3", "name": "Disco Lines & Tinashe - No Broke Boys.mp3"},
+    {"file": "edm/Everytime We Touch.mp3", "name": "Cascada - Everytime We Touch.mp3"},
+    {"file": "edm/Heads Will Roll (A-Trak Remix).mp3", "name": "Yeah Yeah Yeahs - Heads Will Roll (A-Trak Remix).mp3"},
+    {"file": "edm/John Summit & Absolutely - DON'T BELIEVE IT (Official Visualizer).mp3", "name": "John Summit & Absolutely - DON'T BELIEVE IT.mp3"},
+    {"file": "edm/John Summit & Hayla - Shiver (Official Lyric Visualizer).mp3", "name": "John Summit & Hayla - Shiver.mp3"},
+    {"file": "edm/John Summit & Hayla - Where You Are (Lyric Visualizer).mp3", "name": "John Summit & Hayla - Where You Are.mp3"},
+    {"file": "edm/John Summit & Sub Focus - Go Back (ft. Julia Church).mp3", "name": "John Summit & Sub Focus - Go Back ft. Julia Church.mp3"},
+    {"file": "edm/Loud Luxury - Body (feat. brando).mp3", "name": "Loud Luxury - Body ft. Brando.mp3"},
+    {"file": "edm/MEDUZA, Goodboys - Piece Of Your Heart (Visualizer).mp3", "name": "MEDUZA, Goodboys - Piece Of Your Heart.mp3"},
+    {"file": "edm/Noizu - Summer 91 (Looking Back).mp3", "name": "Noizu - Summer 91 (Looking Back).mp3"},
+    {"file": "edm/Sebastian Ingrosso, Tommy Trash, John Martin - Reload (audio).mp3", "name": "Sebastian Ingrosso, Tommy Trash, John Martin - Reload.mp3"},
+    {"file": "edm/Swedish House Mafia ft. John Martin - Don't You Worry Child.mp3", "name": "Swedish House Mafia - Don't You Worry Child ft. John Martin.mp3"},
+    {"file": "edm/Zedd & Hayley Williams - Stay The Night (Lyrics).mp3", "name": "Zedd & Hayley Williams - Stay The Night.mp3"},
+    {"file": "edm/Zedd - Beautiful Now ft. Jon Bellion (Official Audio).mp3", "name": "Zedd - Beautiful Now ft. Jon Bellion.mp3"},
+    {"file": "edm/Zedd - Clarity (feat. Foxes).mp3", "name": "Zedd - Clarity ft. Foxes.mp3"}
+  ]
+},
     {
   "name": "2010s",
   "songs": [

@@ -42,6 +42,15 @@
           "name": "After Hours Originals - Neon Summer.mp3"
         }
       ]
+    },
+    {
+      "name": "EDM",
+      "songs": [
+        {
+          "file": "edm/night-pulse.mp3",
+          "name": "After Hours Originals - Night Pulse.mp3"
+        }
+      ]
     }
   ]
 }
